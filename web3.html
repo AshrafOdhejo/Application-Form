@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<style>
+    .boundIn{
+      display: inline-block;
+      align-content: center;
+      margin: 50px;
+    }
+</style>
+
+</head>
+<body>
+  <fieldset style="display: inline-block; background-color: rgb(247, 243, 237);">
+      <legend><h1> Application Form </h1></legend>
+      <form class="boundIn">
+          <fieldset>
+              <legend> <h3>Registration ID</h3></legend>
+              <br/>
+              <label for="email"> Enter Email ID: </label>
+              <input type="text" id="email" placeholder="example@gmail.com">
+              <br/>
+              <br/>
+              <label for="password"> Enter Password: </label>
+              <input type="text" id="password" placeholder="10$01k23a">
+          </fieldset>		
+          <br/>
+          <br/>
+          <fieldset>
+          <legend> <h3>Bio-data</h3></legend>
+          <br/>
+            <label for="contact"> Contact info: </label>
+            <input type="text" id="contact" placeholder="0329-2249260">
+            <br/>
+            <br/>
+            <label for="date"> Date of Birth: </label>
+            <input type="date" id="birth">
+            <br/>
+            <br/>
+            <label for="gender"> Gender </label>
+            <select name="gender" id="gender">
+            <option value="male"> Male </option>
+            <option value="female"> Female </option>
+            <option value="other"> Prefer not to say </option>
+            </select>
+          <br/>
+          <br/>
+            <label for="rel"> Religion </label>
+            <br/>
+            <label for="radio1"> Islam </label>
+            <input type="radio" name="radio1" id="radio1">
+            <label for="radio2"> Cristainity </label>
+            <input type="radio" name="radio2" id="radio2">
+            <label for="radio3"> Hinduism </label>
+            <input type="radio" name="radio3" id="radio3">
+            <br/>
+            <br/>
+            <label for="lang"> Choose Language </label>
+            <br/>
+            <label for="lang1"> English </label>
+            <input type="checkbox"  name="lang1" id="lang1">
+            <label for="lang2"> Urdu </label>
+            <input type="checkbox"  name="lang2" id="lang2">
+            <label for="lang3"> Both </label>
+            <input type="checkbox" name="lang3" id="lang3">
+            <br/>
+            <br/>
+            <label for="experience"> Work Experience </label>
+            <input type="number" id="experience">
+          </fieldset>
+          <br/>
+          <br/>
+          <fieldset>
+        <legend><h3> Documents</h3> </legend>
+          <br/>
+          <label for="imag"> Insert Your Profile Image </label>
+          <br/>
+          <input type="file" name="image" id="imag">
+          <br/>
+          <br/>
+          <label for="image2"> CNIC front image </label>
+          <br/>
+          <input type="file" name="image2" id="image2">
+          <br/>
+          <br/>
+          <label for="image3"> CNIC back image </label>
+          <br/>
+          <input type="file" name="image3" id="image3">
+          <br/>
+          </fieldset>
+          <br/>
+          <label for="textarea"><h3> Comments </h3></label>
+          <br/>
+          <textarea name="textarea" id="textarea" cols="40" rows="10"></textarea>
+          <br/>
+          <input style="background-color:rgb(91, 111, 221)"  type="submit" value="Register">
+      </form>
+  </fieldset>
+</body>
+</html>
